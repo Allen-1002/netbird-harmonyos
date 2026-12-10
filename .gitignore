@@ -1,0 +1,14 @@
+toolchain/
+.work/
+third_party/
+harmony/**/build/
+harmony/**/oh_modules/
+harmony/.hvigor/
+harmony/.idea/
+harmony/local.properties
+harmony/entry/libs/**/*.so
+*.p12
+*.cer
+*.p7b
+*.csr
+.DS_Store

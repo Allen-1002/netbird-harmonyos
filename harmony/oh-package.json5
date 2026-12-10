@@ -1,0 +1,6 @@
+{
+  "modelVersion": "5.0.0",
+  "description": "NetBird client for HarmonyOS (self-hosted)",
+  "dependencies": {},
+  "devDependencies": {}
+}

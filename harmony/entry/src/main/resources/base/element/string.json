@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "NetBird 鸿蒙客户端" },
+    { "name": "EntryAbility_desc", "value": "NetBird 主界面" },
+    { "name": "EntryAbility_label", "value": "NetBird" },
+    { "name": "VpnAbility_desc", "value": "NetBird WireGuard 隧道" }
+  ]
+}
